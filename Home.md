@@ -1,6 +1,6 @@
 # Front-End Web: Explorations in Storytelling
 
-## Provisional 15-Week Curriculum Scaffold
+## 15-Week Curriculum Scaffold
 
 This scaffold translates the course foundation into a class-by-class progression. It uses the existing course wiki as technical source material, the earlier *Web Explorations in Storytelling* proposal as a collection of expressive possibilities, and the new course arc as its structure.
 
