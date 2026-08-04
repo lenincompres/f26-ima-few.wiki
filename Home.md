@@ -3,7 +3,7 @@
 
 This scaffold translates the course foundation into a class-by-class progression. The sequence and major milestones are stable enough to make expectations clear. Particular examples, demonstrations, activities, and weekly experiments may change in response to what the class discovers.
 
-## Class 1 — The Browser as a Storytelling Space
+## Class 1: The Browser as a Storytelling Space
 
 **Technical focus:** How the web works; browser and server; HTML document structure; semantic elements; attributes; text, images, and links; Developer Tools; GitHub account setup; introductory Markdown; course repository and wiki.
 
@@ -15,7 +15,7 @@ This scaffold translates the course foundation into a class-by-class progression
 
 **Field Notes prompt:** What became possible simply by arranging and linking information? What still feels mysterious about how a page becomes a page?
 
-## Class 2 — Paths, Sequence, and Revelation
+## Class 2: Paths, Sequence, and Revelation
 
 **Technical focus:** Semantic HTML; relative and absolute paths; multi-page structures; navigation; media; alt text; information architecture; sitemaps and wireframes; introductory accessibility.
 
@@ -27,7 +27,7 @@ This scaffold translates the course foundation into a class-by-class progression
 
 **Field Notes prompt:** What did your structure encourage the audience to notice or miss? Where did another person take a path you did not anticipate?
 
-## Class 3 — Visual Language and Atmosphere
+## Class 3: Visual Language and Atmosphere
 
 **Technical focus:** CSS syntax; selectors; classes and IDs; cascade and inheritance; box model; units; typography; color; backgrounds; spacing and hierarchy.
 
@@ -39,7 +39,7 @@ This scaffold translates the course foundation into a class-by-class progression
 
 **Field Notes prompt:** Which visual decision changed the meaning most? What did you discover about the difference between making something attractive and giving it a voice?
 
-## Class 4 — Composition Across Screens
+## Class 4: Composition Across Screens
 
 **Technical focus:** Display; Flexbox; Grid; positioning; responsive units; media queries; responsive images; mobile interaction; personal repositories; GitHub Pages.
 
@@ -51,7 +51,7 @@ This scaffold translates the course foundation into a class-by-class progression
 
 **Field Notes prompt:** What did the small screen force you to decide? Did responsiveness preserve the same story, or create another version of it?
 
-## Class 5 — Transformation Without JavaScript
+## Class 5: Transformation Without JavaScript
 
 **Technical focus:** Pseudo-classes and pseudo-elements; hover, focus, and active states; transitions; transforms; keyframe animation; reduced motion; feedback and affordances.
 
@@ -63,7 +63,7 @@ This scaffold translates the course foundation into a class-by-class progression
 
 **Field Notes prompt:** When did motion or transformation deepen the experience, and when did it distract? What did testing reveal that your proposal could not?
 
-## Class 6 — Midterm: Form, Atmosphere, and Audience
+## Class 6: Midterm: Form, Atmosphere, and Audience
 
 **Technical focus:** Integration and consolidation of semantic HTML, CSS, responsive design, accessibility, publishing, and debugging.
 
@@ -75,7 +75,7 @@ This scaffold translates the course foundation into a class-by-class progression
 
 **Field Notes prompt:** What did you learn from watching someone encounter your work? What will you carry into the second half of the course?
 
-## Class 7 — Rules, Decisions, and Consequences
+## Class 7: Rules, Decisions, and Consequences
 
 **Technical focus:** JavaScript syntax; values and types; variables; operators; conditionals; functions; scope; console and error messages.
 
@@ -87,7 +87,7 @@ This scaffold translates the course foundation into a class-by-class progression
 
 **Field Notes prompt:** Which part of your intention was hardest to express as a rule? What unexpected behavior did the code produce?
 
-## Class 8 — Collections, Objects, and Variation
+## Class 8: Collections, Objects, and Variation
 
 **Technical focus:** Arrays; objects; loops; array methods; object properties and methods; randomness; organizing related information.
 
@@ -99,7 +99,7 @@ This scaffold translates the course foundation into a class-by-class progression
 
 **Field Notes prompt:** What remained coherent across variations? When did randomness feel meaningful, absurd, revealing, or empty?
 
-## Class 9 — The Page Responds
+## Class 9: The Page Responds
 
 **Technical focus:** The DOM; selecting and traversing elements; text and HTML content; attributes and classes; creating and appending elements; event listeners; forms and user input.
 
@@ -111,7 +111,7 @@ This scaffold translates the course foundation into a class-by-class progression
 
 **Field Notes prompt:** What did users think was possible before acting? How did the page teach—or fail to teach—its own behavior?
 
-## Class 10 — Stories from Elsewhere
+## Class 10: Stories from Elsewhere
 
 **Technical focus:** Asynchronous code; promises; `fetch`; `async`/`await`; JSON; APIs; loading, errors, and uncertainty; source attribution.
 
@@ -125,7 +125,7 @@ This scaffold translates the course foundation into a class-by-class progression
 
 **Field Notes prompt:** What assumptions did the source or dataset carry? What did you add through selection, framing, and interaction?
 
-## Class 11 — Data as Evidence, Portrait, Argument, or Fable
+## Class 11: Data as Evidence, Portrait, Argument, or Fable
 
 **Technical focus:** JSON and CSV; parsing; mapping, filtering, sorting, and grouping; introductory visual representation; scales and labels; missing data; ethics and context.
 
@@ -139,7 +139,7 @@ This scaffold translates the course foundation into a class-by-class progression
 
 **Field Notes prompt:** What did your representation clarify, conceal, or imply? What is the project claiming responsibility for?
 
-## Class 12 — Components, Characters, and Systems
+## Class 12: Components, Characters, and Systems
 
 **Technical focus:** Classes; constructors; methods; instances; composition; reusable DOM components or custom elements; organizing a growing project.
 
@@ -151,7 +151,7 @@ This scaffold translates the course foundation into a class-by-class progression
 
 **Field Notes prompt:** What became easier to think about after you modeled it? What abstraction made the project harder to understand?
 
-## Class 13 — Memory, Passage, and Integration
+## Class 13: Memory, Passage, and Integration
 
 **Technical focus:** `URLSearchParams`; query strings; browser storage; cookies as a concept and legacy mechanism; passing and persisting state; integrating HTML, CSS, JavaScript, data, and media; optional pathways into sound, animation, or creative-coding libraries as projects require.
 
@@ -163,7 +163,7 @@ This scaffold translates the course foundation into a class-by-class progression
 
 **Field Notes prompt:** What should the project remember, and what should it deliberately forget? Which remaining problem most affects the audience experience?
 
-## Class 14 — Final Workshop and Playtesting
+## Class 14: Final Workshop and Playtesting
 
 **Technical focus:** Testing across people, devices, and browsers; debugging; accessibility review; performance and asset decisions; feedback synthesis; revision and scope.
 
@@ -175,7 +175,7 @@ This scaffold translates the course foundation into a class-by-class progression
 
 **Field Notes prompt:** What did you see users do that you did not predict? What will you clarify, preserve, deepen, or remove—and why?
 
-## Class 15 — Final Presentations and Critique
+## Class 15: Final Presentations and Critique
 
 **Technical focus:** Publishing, presentation, documentation, and articulation of significant code and design decisions.
 
