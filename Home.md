@@ -1,4 +1,5 @@
-# Front-End Web: Explorations in Storytelling - 15-Week Curriculum Scaffold
+# Front-End Web: Explorations in Storytelling
+*15-Week Curriculum Scaffold*
 
 This scaffold translates the course foundation into a class-by-class progression. The sequence and major milestones are stable enough to make expectations clear. Particular examples, demonstrations, activities, and weekly experiments may change in response to what the class discovers.
 
