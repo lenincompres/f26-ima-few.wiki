@@ -15,6 +15,8 @@ This scaffold translates the course foundation into a class-by-class progression
 
 **Field Notes prompt:** What became possible simply by arranging and linking information? What still feels mysterious about how a page becomes a page?
 
+[Weekly Guide](https://github.com/lenincompres/f26-ima-few/tree/main/week%2001)
+
 ## 2. Paths, Sequence, and Revelation
 
 **Technical focus:** Semantic HTML; relative and absolute paths; multi-page structures; navigation; media; alt text; information architecture; sitemaps and wireframes; introductory accessibility.
