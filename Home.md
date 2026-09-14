@@ -153,7 +153,7 @@ This scaffold translates the course foundation into a class-by-class progression
 
 **Field Notes prompt:** What became easier to think about after you modeled it? What abstraction made the project harder to understand?
 
-### 13. Memory, Integration, and Playtesting
+## 13. Memory, Integration, and Playtesting
 
 **Technical focus:** `URLSearchParams`; query strings; `localStorage`; passing and persisting state; integrating HTML, CSS, JavaScript, data, and media; user testing; debugging; accessibility; performance; final refinement.
 
