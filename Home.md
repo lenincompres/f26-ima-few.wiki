@@ -153,31 +153,30 @@ This scaffold translates the course foundation into a class-by-class progression
 
 **Field Notes prompt:** What became easier to think about after you modeled it? What abstraction made the project harder to understand?
 
-## 13. Memory, Passage, and Integration
+### 13. Memory, Integration, and Playtesting
 
-**Technical focus:** `URLSearchParams`; query strings; browser storage; cookies as a concept and legacy mechanism; passing and persisting state; integrating HTML, CSS, JavaScript, data, and media; optional pathways into sound, animation, or creative-coding libraries as projects require.
+**Technical focus:** `URLSearchParams`; query strings; `localStorage`; passing and persisting state; integrating HTML, CSS, JavaScript, data, and media; user testing; debugging; accessibility; performance; final refinement.
 
-**Storytelling question:** What can an experience remember, carry between pages, personalize, or allow one audience member to leave for another?
+**Storytelling question:**  
+**What should an experience remember—and what does another person's encounter reveal that intention alone cannot?**
 
-**Shared exploration:** Pass a fragment of state from one page or person to another, then design what should be remembered, forgotten, exposed, or kept private.
+**Wonder trigger:**  
+We revisit a page after leaving it—or send the same URL to someone else—and discover that an experience can carry information across pages, visits, and people. Then we hand our projects to someone who has never used them before and watch what happens without explaining how they are supposed to work.
 
-**Milestone:** Integrated beta of the final project with its core audience experience working. Conduct a technical triage: essential, desirable, and unnecessary features.
+**Experiment:**  
+Add a meaningful form of memory or continuity to your project using a query string, URL parameter, or browser storage. Then bring the project into a working beta state by integrating its essential HTML, CSS, JavaScript, data, and media.
 
-**Field Notes prompt:** What should the project remember, and what should it deliberately forget? Which remaining problem most affects the audience experience?
+Exchange projects with classmates for structured playtesting. Observe before explaining. Where does someone click? What do they ignore? What do they misunderstand? What surprises them? What works differently from what you intended?
 
-## 14. Final Workshop and Playtesting
+Use what you observe to debug, revise, simplify, and polish the experience. Triage remaining features into **essential, desirable, and unnecessary** so that the final week is spent strengthening the experience rather than expanding its scope.
 
-**Technical focus:** Testing across people, devices, and browsers; debugging; accessibility review; performance and asset decisions; feedback synthesis; revision and scope.
+**Field Notes:**  
+**What did your project need to remember, and why? What did another person reveal about your project that you could not see while making it? What will you change because of that encounter?**
 
-**Storytelling question:** What does another person’s encounter reveal that intention alone cannot?
+**Final preparation:**  
+Complete and publish the final project. Test it across browsers, screen sizes, and devices where possible. Resolve critical bugs, review accessibility and performance, and prepare to present both the experience itself and something you discovered through making and testing it.
 
-**Shared exploration:** Structured playtesting in rounds: silent observation, audience account, maker questions, and revision decisions. Students distinguish bugs, usability barriers, interpretive surprises, and productive ambiguity.
-
-**Milestone:** Tested final project and revision plan. Protect the central experience; cut features that jeopardize it.
-
-**Field Notes prompt:** What did you see users do that you did not predict? What will you clarify, preserve, deepen, or remove—and why?
-
-## 15. Final Presentations and Critique
+## 14. Final Presentations and Critique
 
 **Technical focus:** Publishing, presentation, documentation, and articulation of significant code and design decisions.
 
