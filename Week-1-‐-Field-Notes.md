@@ -11,3 +11,4 @@ Field Notes are records of exploration: questions, observations, experiments, su
 - Emma - [Field Notes](https://github.com/et2882-stack/front-end-web/wiki/Week-01)
 - Karen - [Field Notes](https://github.com/ks7481/front-end-web/wiki/Week-1)
 - Minnie - [Field Notes](https://app.notion.com/p/9-8-3d6d458793cf80eba002da3c46534c84?source=copy_link)
+- Cyan - [Field Notes](https://github.com/et2882-stack/front-end-web/wiki/Week-01)
