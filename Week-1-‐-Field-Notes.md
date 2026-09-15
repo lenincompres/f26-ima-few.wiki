@@ -14,3 +14,4 @@ Field Notes are records of exploration: questions, observations, experiments, su
 - Cyan - [Field Notes](https://github.com/cykwoun/front-end-web/wiki/Week-01)
 - Kajel - [Field Notes](https://github.com/kajeld/front-end-web/wiki/Field-Notes)
 - SeungYeon - [Field Notes](https://github.com/choisy0507/front-end-web/wiki/Week-01)
+- Ajay - [Field Notes](https://github.com/ajaytemal-source/front-end-web/wiki/Week-1-Field-Notes)
