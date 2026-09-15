@@ -29,6 +29,8 @@ This scaffold translates the course foundation into a class-by-class progression
 
 **Field Notes prompt:** What did your structure encourage the audience to notice or miss? Where did another person take a path you did not anticipate?
 
+[Weekly Guide](https://github.com/lenincompres/f26-ima-few/tree/main/week%2002)
+
 ## 3. Visual Language and Atmosphere
 
 **Technical focus:** CSS syntax; selectors; classes and IDs; cascade and inheritance; box model; units; typography; color; backgrounds; spacing and hierarchy.
