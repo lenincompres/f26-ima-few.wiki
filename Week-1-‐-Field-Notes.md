@@ -8,3 +8,4 @@ Field Notes are records of exploration: questions, observations, experiments, su
 
 - Siksaka - [Field Notes](https://github.com/siksakas/few-2026-ima-siksakas/wiki/Week-1)
 - Silvia - [Field Notes](https://github.com/SilviaZzz1/Silvia-Zhou-front-end-web-Fall26/tree/main/Week01)
+- Emma - [Field Notes](https://github.com/et2882-stack/front-end-web/wiki/Week-01)
