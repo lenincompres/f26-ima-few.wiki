@@ -33,3 +33,7 @@ You might also consider:
 * What seemed obvious to you but not to them?
 * Did someone use your experience differently than you expected?
 * What do you notice about navigation on other websites now that you have designed your own?
+
+## Class Field Notes
+
+- **Your Name** — [Field Notes](LINK)
