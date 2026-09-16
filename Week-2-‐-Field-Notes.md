@@ -1,0 +1,35 @@
+Field Notes are a record of your exploration—not a summary of what happened in class or proof that you understood everything.
+
+Document what captured your curiosity, confused you, surprised you, failed, changed, or made you notice something differently.
+
+Your notes might include:
+
+* Obse* rvations
+* Questions
+* Screenshots
+* Sketches
+* Sitemaps
+* User flows
+* Wireframes
+* Code fragments
+* Links
+* Failed experiments
+* Something another student noticed
+* Something a user did that you did not expect
+* Something you want to try next
+* You do not need to answer every prompt.
+
+## This Week
+
+**How did thinking about someone else's path through the website change the way you designed it?**
+
+**What happened when someone else encountered your experience without your help?**
+
+You might also consider:
+
+* When did a link become more than navigation?
+* What did you discover by drawing the experience as a map?
+* Where did a visitor become confused?
+* What seemed obvious to you but not to them?
+* Did someone use your experience differently than you expected?
+* What do you notice about navigation on other websites now that you have designed your own?
