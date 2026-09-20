@@ -37,3 +37,4 @@ You might also consider:
 ## Class Field Notes
 
 - **Your Name** — [Field Notes](LINK)
+- **Silvia Zhou** — [Field Notes Week02](https://github.com/SilviaZzz1/Silvia-Zhou-front-end-web-Fall26/tree/main/Week02)
