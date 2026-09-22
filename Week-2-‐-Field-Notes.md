@@ -45,4 +45,5 @@ You might also consider:
 - **Karen S** - [Field Notes](https://github.com/ks7481/front-end-web/wiki/Week-2)
 - **Kajel Damani** - [Field Notes](https://github.com/kajeld/front-end-web/wiki/Week-02)
 - **Clara Yue** - [Field Notes](https://github.com/yuec002/clara-front-end-web/wiki/FIELD-NOTES-%232-%E2%80%90-CHLORCOLATEBOX)
+- **Ajay Temal** - [Field Notes](https://github.com/ajaytemal-source/front-end-web/wiki/Week-2-Field-Notes)
 - **Phoebe(Erdemdelgerekh)** - [Field Notes]
