@@ -40,3 +40,4 @@ You might also consider:
 - **Silvia Zhou** — [Field Notes Week02](https://github.com/SilviaZzz1/Silvia-Zhou-front-end-web-Fall26/tree/main/Week02)
 - **Emma Tian** - [Field Notes](https://github.com/et2882-stack/front-end-web/wiki/Week-02)
 - **Cyan Kwoun** - [Field Notes](https://github.com/cykwoun/front-end-web/wiki/Week-02#field-notes)
+- **Mike Huang** - [Field Notes](https://app.notion.com/p/Week-2-field-note-3dda6cc1d6ab80de811ddbbbdc0c5060?source=copy_link)
