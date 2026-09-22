@@ -4,7 +4,7 @@ Document what captured your curiosity, confused you, surprised you, failed, chan
 
 Your notes might include:
 
-* Obse* rvations
+* Observations
 * Questions
 * Screenshots
 * Sketches
