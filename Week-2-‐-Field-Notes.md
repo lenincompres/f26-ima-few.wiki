@@ -44,3 +44,4 @@ You might also consider:
 - **Minnie Y** - [Field Notes](https://app.notion.com/p/Week-2-3ddd458793cf80d9bd77e9d6aef934f3?source=copy_link)
 - **Karen S** - [Field Notes](https://github.com/ks7481/front-end-web/wiki/Week-2)
 - **Kajel Damani** - [Field Notes](https://github.com/kajeld/front-end-web/wiki/Week-02)
+- **Clara Yue** - [Field Notes](https://github.com/yuec002/clara-front-end-web/wiki/FIELD-NOTES-%232-%E2%80%90-CHLORCOLATEBOX)
