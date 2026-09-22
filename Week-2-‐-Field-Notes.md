@@ -41,3 +41,4 @@ You might also consider:
 - **Emma Tian** - [Field Notes](https://github.com/et2882-stack/front-end-web/wiki/Week-02)
 - **Cyan Kwoun** - [Field Notes](https://github.com/cykwoun/front-end-web/wiki/Week-02#field-notes)
 - **Mike Huang** - [Field Notes](https://app.notion.com/p/Week-2-field-note-3dda6cc1d6ab80de811ddbbbdc0c5060?source=copy_link)
+- **Minnie Y** - [Field Notes](https://app.notion.com/p/Week-2-3ddd458793cf80d9bd77e9d6aef934f3?source=copy_link)
