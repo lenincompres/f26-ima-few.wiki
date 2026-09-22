@@ -38,3 +38,4 @@ You might also consider:
 
 - **Your Name** — [Field Notes](LINK)
 - **Silvia Zhou** — [Field Notes Week02](https://github.com/SilviaZzz1/Silvia-Zhou-front-end-web-Fall26/tree/main/Week02)
+- **Emma Tian** - [Field Notes](https://github.com/et2882-stack/front-end-web/wiki/Week-02)
