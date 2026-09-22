@@ -49,3 +49,4 @@ You might also consider:
 - **Phoebe(Erdemdelgerekh)** - [Field Notes](https://github.com/Erdemeeesgithub/f26-ima/blob/main/week-02/README.md)
 - **SeungYeon Choi** - [Field Notes](https://github.com/choisy0507/front-end-web/wiki/Week-02-Field-Notes)
 - **Siksaka Suriyasat** - [Field Notes](https://github.com/siksakas/few-2026-ima-siksakas/wiki/Week-2)
+- **Micah Parnass** - [Field Notes](https://github.com/micahparnass/Front-End-Web-Micah-Parnass-/blob/main/README.md)
