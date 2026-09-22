@@ -43,6 +43,8 @@ This scaffold translates the course foundation into a class-by-class progression
 
 **Field Notes prompt:** Which visual decision changed the meaning most? What did you discover about the difference between making something attractive and giving it a voice?
 
+[weekly guide](https://github.com/lenincompres/f26-ima-few/tree/main/week%2003)
+
 ## 4. Composition Across Screens
 
 **Technical focus:** Display; Flexbox; Grid; positioning; responsive units; media queries; responsive images; mobile interaction; personal repositories; GitHub Pages.
