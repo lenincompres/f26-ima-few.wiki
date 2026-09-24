@@ -2,7 +2,7 @@ This page is our shared directory of **Field Notes** for the semester. Add your 
 
 Field Notes are records of exploration: questions, observations, experiments, surprises, failures, connections, and discoveries that emerge as you work. This directory gives us a way to visit each other's explorations, see different approaches to the same material, and learn from what others are noticing.
 
-[weekl 03 guide](https://github.com/lenincompres/f26-ima-few/tree/main/week%2003)
+[Week 03 course guide](https://github.com/lenincompres/f26-ima-few/tree/main/week%2003)
 
 ## Class Field Notes
 
