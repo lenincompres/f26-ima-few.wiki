@@ -8,4 +8,4 @@ Field Notes are records of exploration: questions, observations, experiments, su
 
 - **Your Name** — [Field Notes](LINK)
 - **Silvia Zhou** — [Field Notes Week03](https://github.com/SilviaZzz1/Silvia-Zhou-front-end-web-Fall26/tree/main/Week03)
-- **Minnie Yu** - [Field Notes Week03](https://github.com/1o15nmxy/Front-end-Web/tree/072acf8576eaf8254f4e05773f53e317cb97c14d/week-03)
+- **Minnie Yu** - [Field Notes Week03](https://github.com/1o15nmxy/Front-end-Web/tree/62919a8bb6dab9455d6986179e14bf54c3c0188e/week-03)
