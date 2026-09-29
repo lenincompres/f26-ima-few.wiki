@@ -13,3 +13,4 @@ Field Notes are records of exploration: questions, observations, experiments, su
 - **SeungYeon Choi** — [Field Notes](https://github.com/choisy0507/front-end-web/wiki/Week-03-Field-Notes)
 - **Karen Sefordzi** — [Field Notes](https://github.com/ks7481/front-end-web/wiki/Week-3)
 - **Clara Yue** — [Field Notes](https://github.com/yuec002/clara-front-end-web/wiki/FIELD-NOTES-%233-%E2%80%90-OBJECT-MOODS)
+- **Ajay Temal** - [Field Notes](https://github.com/ajaytemal-source/front-end-web/wiki/Week-3-Field-Notes)
