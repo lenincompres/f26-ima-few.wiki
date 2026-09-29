@@ -18,3 +18,4 @@ Field Notes are records of exploration: questions, observations, experiments, su
 - **Cyan Kwoun** — [Field Notes](https://github.com/cykwoun/front-end-web/wiki/Week-03#field-notes)
 - **Kajel Damani** - [Field Notes](https://github.com/kajeld/front-end-web/wiki/Week-Three)
 - **Siksaka S** - [Field Notes](https://github.com/siksakas/few-2026-ima-siksakas/wiki/Week-3)
+- **Micah Parnass** - [Field Notes](https://github.com/micahparnass/Front-End-Web-Micah-Parnass-/blob/main/Week3)
