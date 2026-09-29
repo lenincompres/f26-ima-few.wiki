@@ -16,3 +16,4 @@ Field Notes are records of exploration: questions, observations, experiments, su
 - **Ajay Temal** - [Field Notes](https://github.com/ajaytemal-source/front-end-web/wiki/Week-3-Field-Notes)
 - **Phoebe(Erdemdelgerekh)** — [Field Notes](https://github.com/Erdemeeesgithub/f26-ima/blob/main/week-03/README.md)
 - **Cyan Kwoun** — [Field Notes](https://github.com/cykwoun/front-end-web/wiki/Week-03#field-notes)
+- **Kajel Damani** - [Field Notes](https://github.com/kajeld/front-end-web/wiki/Week-Three)
