@@ -11,3 +11,4 @@ Field Notes are records of exploration: questions, observations, experiments, su
 - **Minnie Yu** - [Field Notes Week03](https://github.com/1o15nmxy/Front-end-Web/tree/62919a8bb6dab9455d6986179e14bf54c3c0188e/week-03)
 - **Emma Tian** — [Field Notes](https://github.com/et2882-stack/front-end-web/wiki/Week-03)
 - **SeungYeon Choi** — [Field Notes](https://github.com/choisy0507/front-end-web/wiki/Week-03-Field-Notes)
+- **Karen Sefordzi** — [Field Notes](https://github.com/ks7481/front-end-web/wiki/Week-3)
