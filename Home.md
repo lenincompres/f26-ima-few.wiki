@@ -57,6 +57,8 @@ This scaffold translates the course foundation into a class-by-class progression
 
 **Field Notes prompt:** What did the small screen force you to decide? Did responsiveness preserve the same story, or create another version of it?
 
+[weekly guide](https://github.com/lenincompres/f26-ima-few/tree/main/week%2004)
+
 ## 5. Transformation Without JavaScript
 
 **Technical focus:** Pseudo-classes and pseudo-elements; hover, focus, and active states; transitions; transforms; keyframe animation; reduced motion; feedback and affordances.
