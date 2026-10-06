@@ -47,6 +47,6 @@ You might also consider:
 - **Clara Yue** - [Field Notes](https://github.com/yuec002/clara-front-end-web/wiki/FIELD-NOTES-%232-%E2%80%90-CHLORCOLATEBOX)
 - **Ajay Temal** - [Field Notes](https://github.com/ajaytemal-source/front-end-web/wiki/Week-2-Field-Notes)
 - **Phoebe(Erdemdelgerekh)** - [Field Notes](https://github.com/Erdemeeesgithub/f26-ima/blob/main/week-02/README.md)
-- **SeungYeon Choi** - [Field Notes](https://github.com/choisy0507/front-end-web/wiki/Week-02-Field-Notes)
+- **SeungYeon Choi** - [Field Notes](https://github.com/choisy0507/front-end-web/wiki#week-02)
 - **Siksaka Suriyasat** - [Field Notes](https://github.com/siksakas/few-2026-ima-siksakas/wiki/Week-2)
 - **Micah Parnass** - [Field Notes](https://github.com/micahparnass/Front-End-Web-Micah-Parnass-/blob/main/README.md)
