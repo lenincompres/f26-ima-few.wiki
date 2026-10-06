@@ -59,7 +59,7 @@ This scaffold translates the course foundation into a class-by-class progression
 
 [weekly guide](https://github.com/lenincompres/f26-ima-few/tree/main/week%2004)
 
-## 5. Transformation Without JavaScript
+## 5. A Web That Responds
 
 **Technical focus:** Pseudo-classes and pseudo-elements; hover, focus, and active states; transitions; transforms; keyframe animation; reduced motion; feedback and affordances.
 
