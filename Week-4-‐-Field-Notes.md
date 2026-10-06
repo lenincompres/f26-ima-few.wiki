@@ -10,3 +10,4 @@ Field Notes are records of exploration: questions, observations, experiments, su
 - **Silvia** — [Field Notes04](https://github.com/SilviaZzz1/Silvia-Zhou-front-end-web-Fall26/tree/main/Week04)
 - **Emma** - [Field Notes](https://github.com/et2882-stack/front-end-web/wiki/Week-04)
 - **SeungYeon** - [Field Notes](https://github.com/choisy0507/front-end-web/wiki#week-04)
+- **Kajel** - [Field Notes](https://github.com/kajeld/front-end-web/wiki/Week-04)
