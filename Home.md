@@ -71,6 +71,8 @@ This scaffold translates the course foundation into a class-by-class progression
 
 **Field Notes prompt:** When did motion or transformation deepen the experience, and when did it distract? What did testing reveal that your proposal could not?
 
+[weekly guide](https://github.com/lenincompres/f26-ima-few/tree/main/week%2005)
+
 ## 6. Midterm: Form, Atmosphere, and Audience
 
 **Technical focus:** Integration and consolidation of semantic HTML, CSS, responsive design, accessibility, publishing, and debugging.
