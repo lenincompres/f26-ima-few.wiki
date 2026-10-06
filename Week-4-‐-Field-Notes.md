@@ -16,3 +16,4 @@ Field Notes are records of exploration: questions, observations, experiments, su
 - **Ajay** - [Field Notes](https://github.com/ajaytemal-source/front-end-web/wiki/Week-4-Field-Notes)
 - **Clara** - [Field Notes](https://github.com/yuec002/clara-front-end-web/wiki/FIELD-NOTES-%234-%E2%80%90-BLUETOBER)
 - **Cyan** — [Field Notes](https://github.com/cykwoun/front-end-web/wiki/Week-04)
+- **Phoebe(Erdemdelgerekh)** — [Field Notes](https://github.com/Erdemeeesgithub/f26-ima/blob/main/week-04/homework/README.md)
