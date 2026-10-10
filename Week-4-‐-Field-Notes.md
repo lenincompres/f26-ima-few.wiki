@@ -18,3 +18,4 @@ Field Notes are records of exploration: questions, observations, experiments, su
 - **Cyan** — [Field Notes](https://github.com/cykwoun/front-end-web/wiki/Week-04)
 - **Phoebe(Erdemdelgerekh)** — [Field Notes](https://github.com/Erdemeeesgithub/f26-ima/blob/main/week-04/homework/README.md)
 - **Micah** - [Field Notes](https://github.com/micahparnass/Week-4-Homework/blob/main/README.md)
+- **Minnie** - [Field Notes](https://github.com/1o15nmxy/Front-end-Web/tree/b1bbe9adf7146b6a98e7654545504ea70e2ac783/week-04)
