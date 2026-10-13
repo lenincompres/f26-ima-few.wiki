@@ -18,3 +18,4 @@ Midterm Design Presentations:
 - **Clara Yue** - [Field Notes and presentation](https://github.com/yuec002/clara-front-end-web/wiki/FIELD-NOTES-%235-%E2%80%90-MIDTERM-PROPOSAL:-PORTFOLIO)
 - **Cyan Kwoun** — [Field Notes and presentation files](https://github.com/cykwoun/front-end-web/wiki/Week-05)
 - **Phoebe Battogtokh** — [Field Notes and presentation files](https://github.com/Erdemeeesgithub/f26-ima/blob/main/week-05/README.md)
+- **Ajay Temal** - [Field Notes and presentation files](https://github.com/ajaytemal-source/front-end-web/wiki/Week-5-Field-Notes)
