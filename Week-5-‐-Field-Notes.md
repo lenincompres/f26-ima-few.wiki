@@ -8,6 +8,8 @@ Your presentation should communicate the experience you intend to create: its co
 
 These are designs in progress, not finished websites. We will encounter each other's proposals, ask questions, offer perspectives, and discover possibilities before the HTML/CSS build begins.
 
+[Week 05 guide](https://github.com/lenincompres/f26-ima-few/tree/main/week%2005)
+
 Midterm Design Presentations:
 
 - **Your Name** — [Field Notes and presentation files](LINK)
