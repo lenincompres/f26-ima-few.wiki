@@ -14,3 +14,4 @@ Midterm Design Presentations:
 
 - **Your Name** — [Field Notes and presentation files](LINK)
 - **Minnie Yu** - [Field Notes and presentation slidedeck](https://github.com/1o15nmxy/Front-end-Web/tree/cbc92984e5c0a30d3391b8c3b63b038fa6b5cb2c/week-05)
+- **Emma Tian** - [Field Notes and presentation](https://github.com/et2882-stack/front-end-web/wiki/Week-05)
