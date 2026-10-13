@@ -21,4 +21,4 @@ Midterm Design Presentations:
 - **Ajay Temal** - [Field Notes and presentation slidedeck](https://github.com/ajaytemal-source/front-end-web/wiki/Week-5-Field-Notes)
 - **Karen Sefordzi** - [Field Notes and presentation files](https://www.figma.com/slides/D7qJ0KD0AB0km0khHqdWyf/Front-End-Web-Midterm-Presentation?node-id=1-42&t=k2RCBCnPxfftJNlR-0)
 - **Micah Parnass** - [Field Notes and presentation files](https://docs.google.com/presentation/d/1jty5mWgGx7AuclxdvUU1x_JQJo33uMU2gaPPDvWkMvU/edit?usp=sharing)
-**Silvia Zhou** — [Field Notes and presentation files](https://github.com/SilviaZzz1/Silvia-Zhou-front-end-web-Fall26/tree/main/Week05-and-06%20Midterm)
+- **Silvia Zhou** — [Field Notes and presentation files](https://github.com/SilviaZzz1/Silvia-Zhou-front-end-web-Fall26/tree/main/Week05-and-06%20Midterm)
