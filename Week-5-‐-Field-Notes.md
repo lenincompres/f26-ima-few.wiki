@@ -24,3 +24,4 @@ Midterm Design Presentations:
 - **Silvia Zhou** — [Field Notes and presentation files](https://github.com/SilviaZzz1/Silvia-Zhou-front-end-web-Fall26/tree/main/Week05-and-06%20Midterm)
 - **Mike Huang** - [Field Notes and Presentation files](https://docs.google.com/presentation/d/11u_OpgGtZgWMhNS2DGHPmXgfcSkRBoOb5ow50jrIn9w/edit?slide=id.h356ad9a86ae31078_0_15#slide=id.h356ad9a86ae31078_0_15)
 - **SeungYeon Choi** - [Field Notes and Presentation files](https://github.com/choisy0507/front-end-web/wiki#week-05)
+- **Kajel Damani** - [Field Notes & Presentation](https://github.com/kajeld/front-end-web/wiki/Week-05)
