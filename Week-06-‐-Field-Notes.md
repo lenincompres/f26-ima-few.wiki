@@ -10,7 +10,7 @@ Your Field Notes should document that process: what changed between your origina
 
 Next class, we'll visit each other's published websites. Rather than giving another formal presentation, we'll experience the projects as visitors—exploring before the creators explain.
 
-[Week 06 Course Guide](https://github.com/lenincompres/f26-ima-few/tree/main/week%2006)
+[Week 06 Course Guide](https://youyouradv.com/few-midterm/)
 
 ## Midterm Projects & Field Notes
 
