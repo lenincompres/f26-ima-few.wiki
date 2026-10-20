@@ -16,3 +16,4 @@ Next class, we'll visit each other's published websites. Rather than giving anot
 
 - **Your Name** — [Field Notes](LINK) · [Design Presentation](LINK) · [Published Website](LINK)
 - **Silvia** — [Field Notes](https://github.com/SilviaZzz1/Silvia-Zhou-front-end-web-Fall26/wiki/Week06-Field-Notes) · [Design Presentation](https://www.figma.com/deck/TcGLHo4DiNkLXxre1HlcaD) · [Published Website](https://personalportfolio-web-sz.vercel.app/)
+- **Ajay**  — [Field Notes](https://github.com/ajaytemal-source/front-end-web/wiki/Week-6-Field-Notes) · [Design Presentation](https://1drv.ms/p/c/b30be163853529be/IQCYHW3XUiv4TJn07CegHXPiASCkvjfykmIXTtXruERLzec?e=2vDbHZ) · [Published Website](https://ajaytemal-source.github.io/portfolio/)
