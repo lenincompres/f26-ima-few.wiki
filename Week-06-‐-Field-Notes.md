@@ -22,4 +22,4 @@ Next class, we'll visit each other's published websites. Rather than giving anot
 - **Minnie** - [Field Notes](https://github.com/1o15nmxy/Front-end-Web/tree/f8946d6d41e013f0ae2c2dd18d7014246a2c9192/week-06-midterm/dream_archive) · [Design Presentation](https://docs.google.com/presentation/d/1uRWrupydjUUwBR30O0tuyO8atMNOfXuWQ635vhC52_8/edit?usp=sharing) · [Published Website](http://youyouradv.com/few-midterm/)
 - **Micah** - [Published Website](https://micahparnass.github.io/midterm-website/) [Design Presentation] (https://docs.google.com/presentation/d/1jty5mWgGx7AuclxdvUU1x_JQJo33uMU2gaPPDvWkMvU/edit?usp=sharing)
 - **Siksaka** - [published site](https://siksakas.github.io/few-midterm/)
-- **Phoebe** - [Field Notes]() · [Design Presentation](https://canva.link/3z6tqhu8jh5dbye) · [Published Website](https://erdemeeesgithub.github.io/f26-ima/week-06(portfolio)/index.html
+- **Phoebe** - [Field Notes]() · [Design Presentation](https://canva.link/3z6tqhu8jh5dbye) · [Published Website](https://erdemeeesgithub.github.io/f26-ima/week-06(portfolio)/index.html)
