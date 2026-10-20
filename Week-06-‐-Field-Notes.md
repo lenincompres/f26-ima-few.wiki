@@ -15,4 +15,4 @@ Next class, we'll visit each other's published websites. Rather than giving anot
 ## Midterm Projects & Field Notes
 
 - **Your Name** — [Field Notes](LINK) · [Design Presentation](LINK) · [Published Website](LINK)
-- **Silvia** — [Field Notes](https://github.com/SilviaZzz1/Silvia-Zhou-front-end-web-Fall26/tree/main/Week05-and-06%20Midterm) · [Design Presentation](https://www.figma.com/deck/TcGLHo4DiNkLXxre1HlcaD) · [Published Website](https://personalportfolio-web-sz.vercel.app/)
+- **Silvia** — [Field Notes](https://github.com/SilviaZzz1/Silvia-Zhou-front-end-web-Fall26/wiki/Week06-Field-Notes) · [Design Presentation](https://www.figma.com/deck/TcGLHo4DiNkLXxre1HlcaD) · [Published Website](https://personalportfolio-web-sz.vercel.app/)
