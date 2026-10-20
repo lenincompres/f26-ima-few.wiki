@@ -1,13 +1,17 @@
-# Week 6 — Midterm Design Studio
+# Week 06 — Midterm Field Notes & Projects
 
-This page is our shared directory of **Midterm Design Presentations**.
+This page is our shared directory of **Midterm Projects and Field Notes**.
 
-Add your name and a link to your design presentation, which may live in your GitHub repository, Figma, Google Slides, or another accessible space.
+Add your name and links to your **Field Notes**, **design presentation**, and **published website**.
 
-Your presentation should communicate the experience you intend to create: its concept, intended experience, inspirations, mood, visual language, sitemap, user flow, wireframes, and responsive intentions.
+Last week, we shared our design proposals. This week, we turn those ideas into working HTML/CSS experiences, informed by the questions, feedback, and discoveries that emerged during our presentations.
 
-These are **designs in progress**, not finished websites. We will encounter each other's proposals, ask questions, offer perspectives, and discover possibilities before the HTML/CSS build begins.
+Your Field Notes should document that process: what changed between your original proposal and the finished website, what you discovered while building, what worked, what didn't, and what you might explore further.
 
-## Midterm Design Presentations
+Next class, we'll visit each other's published websites. Rather than giving another formal presentation, we'll experience the projects as visitors—exploring before the creators explain.
 
-- **Your Name** — [Field Notes and presentation files](LINK)
+[Week 06 Course Guide](https://github.com/lenincompres/f26-ima-few/tree/main/week%2006)
+
+## Midterm Projects & Field Notes
+
+- **Your Name** — [Field Notes](LINK) · [Design Presentation](LINK) · [Published Website](LINK)
