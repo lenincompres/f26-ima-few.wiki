@@ -23,3 +23,4 @@ Next class, we'll visit each other's published websites. Rather than giving anot
 - **Micah** - [Published Website](https://micahparnass.github.io/midterm-website/) [Design Presentation] (https://docs.google.com/presentation/d/1jty5mWgGx7AuclxdvUU1x_JQJo33uMU2gaPPDvWkMvU/edit?usp=sharing)
 - **Siksaka** - [published site](https://siksakas.github.io/few-midterm/)
 - **Phoebe** - [Field Notes]() · [Design Presentation](https://canva.link/3z6tqhu8jh5dbye) · [Published Website](https://erdemeeesgithub.github.io/f26-ima/week-06(portfolio)/index.html)
+- **Cyan** — [Field Notes](https://github.com/cykwoun/front-end-web/wiki/Week-06) · [Design Presentation](https://www.figma.com/design/2WB9GsgDAZPxeyKPbZAuXZ/micehlmajerus?node-id=0-1&t=ZikBCXGaSOAONDP3-1) · [Published Website](https://cykwoun.github.io/front_end_web_exercise/michel-majerus/?utm_source=chatgpt.com#home)
