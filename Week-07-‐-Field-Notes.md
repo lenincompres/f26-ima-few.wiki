@@ -15,3 +15,4 @@ Field Notes are records of exploration: questions, observations, experiments, su
 - **Ajay** - [Field Notes](https://github.com/ajaytemal-source/front-end-web/wiki/Week-7-Field-Notes)
 - **Clara** - [Field Notes](https://github.com/yuec002/clara-front-end-web/wiki/FIELD-NOTES-%237-%E2%80%90-SURPRISEMAKER)
 - **Micah** - [Field Notes](https://github.com/micahparnass/Week-7-Hw/wiki)
+- **Emma** - [Field Notes](https://github.com/et2882-stack/front-end-web/wiki/Week-07)
