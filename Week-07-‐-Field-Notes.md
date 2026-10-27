@@ -17,3 +17,4 @@ Field Notes are records of exploration: questions, observations, experiments, su
 - **Micah** - [Field Notes](https://github.com/micahparnass/Week-7-Hw/wiki)
 - **Emma** - [Field Notes](https://github.com/et2882-stack/front-end-web/wiki/Week-07)
 - **Phoebe** — [Field Notes](https://github.com/Erdemeeesgithub/f26-ima/blob/main/week-07/README.md)
+- **Silvia** — [Week 07 Field Notes](https://github.com/SilviaZzz1/Silvia-Zhou-front-end-web-Fall26/tree/main/Week07)
