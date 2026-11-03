@@ -177,9 +177,11 @@ Exchange projects with classmates for structured playtesting. Observe before exp
 
 Use what you observe to debug, revise, simplify, and polish the experience. Triage remaining features into **essential, desirable, and unnecessary** so that the final week is spent strengthening the experience rather than expanding its scope.
 
-**Field Notes:**  What did your project need to remember, and why? What did another person reveal about your project that you could not see while making it? What will you change because of that encounter?
+**Final project milestone:** A design presentation, not a finished website or working prototype. Students present their final project concepts, intended experiences, inspirations, mood boards, visual language, sitemaps, user flows, wireframes, and plans for interaction.
 
-**Final idea presentation:**  
+Through questions and critique, we explore what makes each idea compelling, what remains unclear, and what possibilities might emerge before building.
+
+**Field Notes prompt:** What did others notice or imagine that you hadn't considered? What will you keep, change, or investigate as you begin building?
 
 ## 14. Integration and Playtesting
 
