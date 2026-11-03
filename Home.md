@@ -161,12 +161,12 @@ This scaffold translates the course foundation into a class-by-class progression
 
 **Field Notes prompt:** What became easier to think about after you modeled it? What abstraction made the project harder to understand?
 
-## 13. Memory, Integration, and Playtesting
+## 13. 	Memory and Continuity
 
 **Technical focus:** `URLSearchParams`; query strings; `localStorage`; passing and persisting state; integrating HTML, CSS, JavaScript, data, and media; user testing; debugging; accessibility; performance; final refinement.
 
 **Storytelling question:**  
-**What should an experience remember—and what does another person's encounter reveal that intention alone cannot?**
+**What should an experience remember, and what changes when it does?**
 
 **Wonder trigger:**  
 We revisit a page after leaving it—or send the same URL to someone else—and discover that an experience can carry information across pages, visits, and people. Then we hand our projects to someone who has never used them before and watch what happens without explaining how they are supposed to work.
@@ -184,7 +184,13 @@ Use what you observe to debug, revise, simplify, and polish the experience. Tria
 **Final preparation:**  
 Complete and publish the final project. Test it across browsers, screen sizes, and devices where possible. Resolve critical bugs, review accessibility and performance, and prepare to present both the experience itself and something you discovered through making and testing it.
 
-## 14. Final Presentations and Critique
+## 14. Integration and Playtesting
+
+Keep the existing work on integrating projects, exchanging them with classmates, observing visitors, debugging, accessibility, and polishing.
+
+**Central question:** What does another person's encounter reveal that intention alone cannot?
+
+## 15. Final Presentations and Critique
 
 **Technical focus:** Publishing, presentation, documentation, and articulation of significant code and design decisions.
 
