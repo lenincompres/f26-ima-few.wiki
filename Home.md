@@ -161,14 +161,14 @@ This scaffold translates the course foundation into a class-by-class progression
 
 **Field Notes prompt:** What became easier to think about after you modeled it? What abstraction made the project harder to understand?
 
-### Week 13 — Memory and Continuity
+## Week 13 — Memory and Continuity
 **Central Question:** What can a page remember, carry, or pass along?
 
 We explore URL parameters, query strings, and browser storage. How can an experience remember choices, preserve information, or change depending on what happened before?
 
 **Final Project Design Presentations:** Share your final project concept, intended experience, inspirations, mood boards, visual language, sitemap, user flows, wireframes, and plans for interaction. Receive feedback before building and refining the final experience.
 
-### Week 14 — Final Presentations and Critique
+## Week 14 — Final Presentations and Critique
 **Central Question:** What happens when our work encounters an audience?
 
 Students present their completed final projects. We explore the experiences as visitors, offer thoughtful critique, and reflect on the discoveries, experiments, challenges, and questions that emerged throughout the semester.
