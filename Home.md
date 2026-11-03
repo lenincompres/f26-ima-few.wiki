@@ -161,45 +161,16 @@ This scaffold translates the course foundation into a class-by-class progression
 
 **Field Notes prompt:** What became easier to think about after you modeled it? What abstraction made the project harder to understand?
 
-## 13. 	Memory and Continuity
+### Week 13 — Memory and Continuity
+**Central Question:** What can a page remember, carry, or pass along?
 
-**Technical focus:** `URLSearchParams`; query strings; `localStorage`; passing and persisting state; integrating HTML, CSS, JavaScript, data, and media; user testing; debugging; accessibility; performance; final refinement.
+We explore URL parameters, query strings, and browser storage. How can an experience remember choices, preserve information, or change depending on what happened before?
 
-**Storytelling question:**  What should an experience remember, and what changes when it does?
+**Final Project Design Presentations:** Share your final project concept, intended experience, inspirations, mood boards, visual language, sitemap, user flows, wireframes, and plans for interaction. Receive feedback before building and refining the final experience.
 
-**Wonder trigger:**  
-We revisit a page after leaving it—or send the same URL to someone else—and discover that an experience can carry information across pages, visits, and people. Then we hand our projects to someone who has never used them before and watch what happens without explaining how they are supposed to work.
+### Week 14 — Final Presentations and Critique
+**Central Question:** What happens when our work encounters an audience?
 
-**Experiment:**  
-Add a meaningful form of memory or continuity to your project using a query string, URL parameter, or browser storage. Then bring the project into a working beta state by integrating its essential HTML, CSS, JavaScript, data, and media.
+Students present their completed final projects. We explore the experiences as visitors, offer thoughtful critique, and reflect on the discoveries, experiments, challenges, and questions that emerged throughout the semester.
 
-Exchange projects with classmates for structured playtesting. Observe before explaining. Where does someone click? What do they ignore? What do they misunderstand? What surprises them? What works differently from what you intended?
-
-Use what you observe to debug, revise, simplify, and polish the experience. Triage remaining features into **essential, desirable, and unnecessary** so that the final week is spent strengthening the experience rather than expanding its scope.
-
-**Final project milestone:** A design presentation, not a finished website or working prototype. Students present their final project concepts, intended experiences, inspirations, mood boards, visual language, sitemaps, user flows, wireframes, and plans for interaction.
-
-Through questions and critique, we explore what makes each idea compelling, what remains unclear, and what possibilities might emerge before building.
-
-**Field Notes prompt:** What did others notice or imagine that you hadn't considered? What will you keep, change, or investigate as you begin building?
-
-## 14. Integration and Playtesting
-
-Keep the existing work on integrating projects, exchanging them with classmates, observing visitors, debugging, accessibility, and polishing.
-
-**Central question:** What does another person's encounter reveal that intention alone cannot?
-
-**Final preparation:**  
-Complete and publish the final project. Test it across browsers, screen sizes, and devices where possible. Resolve critical bugs, review accessibility and performance, and prepare to present both the experience itself and something you discovered through making and testing it.
-
-## 15. Final Presentations and Critique
-
-**Technical focus:** Publishing, presentation, documentation, and articulation of significant code and design decisions.
-
-**Storytelling question:** What did the project discover about storytelling on the web?
-
-**Shared exploration:** Encounter and discuss the final works. Presentations address intention, audience participation, technical and conceptual discoveries, revisions prompted by testing, unresolved limitations, and possible next steps.
-
-**Milestone:** Published final project, presentation, critique, and final Field Notes reflection.
-
-**Field Notes prompt:** What can you now see, make, or ask that you could not at the beginning of the course?
+**Milestone:** Completed final project and final Field Notes reflection.
