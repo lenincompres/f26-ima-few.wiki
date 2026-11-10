@@ -14,4 +14,4 @@ Field Notes are records of exploration: questions, observations, experiments, su
 - **Kajel** - [Field Notes](https://github.com/kajeld/front-end-web/wiki/Week-09)
 - **Minnie** — [Field Notes](https://youyouradv.com/Front-end-Web/week-09/birthday-reading/)
 - **Cyan** — [Field Notes](https://github.com/cykwoun/front-end-web/wiki/Week-09)
-- **Phoebe** — [Field Notes](https://github.com/Erdemeeesgithub/f26-ima/tree/main/week-09)
+- **Phoebe** — [Field Notes](https://github.com/Erdemeeesgithub/f26-ima/blob/main/week-09/README.md)
