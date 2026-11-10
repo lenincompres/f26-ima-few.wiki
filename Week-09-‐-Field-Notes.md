@@ -12,4 +12,4 @@ Field Notes are records of exploration: questions, observations, experiments, su
 - **Karen** — [Field Notes](https://github.com/ks7481/front-end-web/wiki/Week-9)
 - **Ajay** - [Field Notes](https://github.com/ajaytemal-source/front-end-web/wiki/Week-9-Field-Notes)
 - **Kajel** - [Field Notes](https://github.com/kajeld/front-end-web/wiki/Week-09)
-- **Minnie Yu** — [Field Notes](https://youyouradv.com/Front-end-Web/week-09/birthday-reading/)
+- **Minnie** — [Field Notes](https://youyouradv.com/Front-end-Web/week-09/birthday-reading/)
