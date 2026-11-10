@@ -17,3 +17,5 @@ Field Notes are records of exploration: questions, observations, experiments, su
 - **Siksaka** - [Field Notes](https://github.com/siksakas/few-2026-ima-siksakas/wiki/Week-8)
 - **Micah** - [Field Notes](https://github.com/micahparnass/week-8-HW/wiki)
 - **Ajay** - [Field Notes](https://github.com/ajaytemal-source/front-end-web/wiki/Week-8-Field-Notes)
+- **Phoebe** - [Field Notes](https://github.com/Erdemeeesgithub/f26-ima/blob/main/week-08/README.md)
+
