@@ -7,3 +7,4 @@ Field Notes are records of exploration: questions, observations, experiments, su
 ## Class Field Notes
 
 - **Your Name** — [Field Notes](LINK)
+- **Silvia** — [Field Notes09](https://github.com/SilviaZzz1/Silvia-Zhou-front-end-web-Fall26/blob/main/Week09/README.md)
