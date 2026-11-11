@@ -15,3 +15,4 @@ Field Notes are records of exploration: questions, observations, experiments, su
 - **Minnie** — [Field Notes](https://youyouradv.com/Front-end-Web/week-09/birthday-reading/)
 - **Cyan** — [Field Notes](https://github.com/cykwoun/front-end-web/wiki/Week-09)
 - **Phoebe** — [Field Notes](https://github.com/Erdemeeesgithub/f26-ima/blob/main/week-09/README.md)
+- **Clara** — [Field Notes](https://github.com/yuec002/clara-front-end-web/wiki/FIELD-NOTES-%239-%E2%80%90-SURPRISEMAKER-%232)
