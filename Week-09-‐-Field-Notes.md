@@ -13,6 +13,7 @@ Field Notes are records of exploration: questions, observations, experiments, su
 - **Ajay** - [Field Notes](https://github.com/ajaytemal-source/front-end-web/wiki/Week-9-Field-Notes)
 - **Kajel** - [Field Notes](https://github.com/kajeld/front-end-web/wiki/Week-09)
 - **Minnie** — [Field Notes](https://youyouradv.com/Front-end-Web/week-09/birthday-reading/)
+- **Siksaka** - [Field Notes](https://github.com/siksakas/few-2026-ima-siksakas/wiki/Week-9)
 - **Cyan** — [Field Notes](https://github.com/cykwoun/front-end-web/wiki/Week-09)
 - **Phoebe** — [Field Notes](https://github.com/Erdemeeesgithub/f26-ima/blob/main/week-09/README.md)
 - **Clara** — [Field Notes](https://github.com/yuec002/clara-front-end-web/wiki/FIELD-NOTES-%239-%E2%80%90-SURPRISEMAKER-%232)
