@@ -16,3 +16,4 @@ Field Notes are records of exploration: questions, observations, experiments, su
 - **Cyan** — [Field Notes](https://github.com/cykwoun/front-end-web/wiki/Week-09)
 - **Phoebe** — [Field Notes](https://github.com/Erdemeeesgithub/f26-ima/blob/main/week-09/README.md)
 - **Clara** — [Field Notes](https://github.com/yuec002/clara-front-end-web/wiki/FIELD-NOTES-%239-%E2%80%90-SURPRISEMAKER-%232)
+- **SeungYeon** — [Field Notes](https://github.com/choisy0507/front-end-web/wiki/Week-09-Field-Notes)
