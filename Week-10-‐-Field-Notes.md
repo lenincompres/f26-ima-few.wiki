@@ -11,3 +11,4 @@ Field Notes are records of exploration: questions, observations, experiments, su
 - **Ajay** [Field Notes](https://github.com/ajaytemal-source/front-end-web/wiki/Week-10-Field-Notes)
 - **Emma** [Field Notes](https://github.com/et2882-stack/front-end-web/wiki/Week-10)
 - **Karen** — [Field Notes](https://github.com/ks7481/front-end-web/wiki/Week-10)
+- **Cyan** — [Field Notes](https://github.com/cykwoun/front-end-web/wiki/Week-10)
