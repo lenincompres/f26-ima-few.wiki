@@ -14,3 +14,4 @@ Field Notes are records of exploration: questions, observations, experiments, su
 - **Cyan** — [Field Notes](https://github.com/cykwoun/front-end-web/wiki/Week-10)
 - **Clara** — [Field Notes](https://github.com/yuec002/clara-front-end-web/wiki/FIELD-NOTES-%2310-%E2%80%90-NYC-SURPRISE)
 - **Micah** — [Field Notes](https://github.com/micahparnass/api/wiki)
+- **Silvia** — [Field Notes10](https://github.com/SilviaZzz1/Silvia-Zhou-front-end-web-Fall26/tree/main/Week10)
