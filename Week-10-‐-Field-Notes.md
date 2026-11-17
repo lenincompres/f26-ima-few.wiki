@@ -12,3 +12,4 @@ Field Notes are records of exploration: questions, observations, experiments, su
 - **Emma** [Field Notes](https://github.com/et2882-stack/front-end-web/wiki/Week-10)
 - **Karen** — [Field Notes](https://github.com/ks7481/front-end-web/wiki/Week-10)
 - **Cyan** — [Field Notes](https://github.com/cykwoun/front-end-web/wiki/Week-10)
+- **Clara** — [Field Notes](- **Cyan** — [Field Notes](https://github.com/cykwoun/front-end-web/wiki/Week-10))
