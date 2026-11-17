@@ -9,3 +9,4 @@ Field Notes are records of exploration: questions, observations, experiments, su
 - **Your Name** — [Field Notes](LINK)
 - **Phoebe** — [Field Notes](https://github.com/Erdemeeesgithub/f26-ima/blob/main/week-10/README.md)
 - **Ajay** [Field Notes](https://github.com/ajaytemal-source/front-end-web/wiki/Week-10-Field-Notes)
+- **Emma** [Field Notes](https://github.com/et2882-stack/front-end-web/wiki/Week-10)
