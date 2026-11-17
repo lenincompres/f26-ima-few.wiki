@@ -7,3 +7,4 @@ Field Notes are records of exploration: questions, observations, experiments, su
 ## Class Field Notes
 
 - **Your Name** — [Field Notes](LINK)
+- **Phoebe** — [Field Notes](https://github.com/Erdemeeesgithub/f26-ima/blob/main/week-10/README.md)
