@@ -8,7 +8,7 @@ Field Notes are records of exploration: questions, observations, experiments, su
 
 - **Your Name** — [Field Notes](LINK)
 - **SeungYeon** — [Field Notes](https://github.com/choisy0507/front-end-web/wiki#week-07)
-- **Minnie** - [Field Notes](https://youyouradv.com/Front-end-Web/week-07/)
+- **Minnie** - [Field Notes](https://1o15nmxy.github.io/Front-end-Web/week-07/)
 - **Cyan** — [Field Notes](https://github.com/cykwoun/front-end-web/wiki/Week-07)
 - **Karen** — [Field Notes](https://github.com/ks7481/front-end-web/wiki/Week-7)
 - **Kajel** - [Field Notes](https://github.com/kajeld/front-end-web/wiki/Week-07)
