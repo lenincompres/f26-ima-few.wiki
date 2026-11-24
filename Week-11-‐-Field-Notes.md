@@ -12,3 +12,4 @@ Field Notes are records of exploration: questions, observations, experiments, su
 - **Micah** — [Field Notes](https://github.com/micahparnass/usernameAPI/wiki)
 - **Emma** - [Field Notes](https://github.com/et2882-stack/front-end-web/wiki/Week-11)
 - **Clara** - [Field Notes](https://github.com/yuec002/clara-front-end-web/wiki/FIELD-NOTES-%2311-%E2%80%90-NYC-AFTER-HOURS)
+- **Ajay** - [Field Notes](https://github.com/ajaytemal-source/front-end-web/wiki/Week-11-Field-Notes)
