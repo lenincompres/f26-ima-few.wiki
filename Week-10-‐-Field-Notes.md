@@ -16,3 +16,4 @@ Field Notes are records of exploration: questions, observations, experiments, su
 - **Micah** — [Field Notes](https://github.com/micahparnass/api/wiki)
 - **Minnie** - [Field Notes](https://1o15nmxy.github.io/Front-end-Web/week-10/birthday-site/)
 - **Siksaka** - [Field Notes](https://github.com/siksakas/few-2026-ima-siksakas/wiki/Week-10)
+- **SeungYeon** — [Field Notes](https://github.com/choisy0507/front-end-web/wiki/Week-10-Field-Notes)
