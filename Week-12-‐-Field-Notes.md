@@ -7,3 +7,4 @@ Field Notes are records of exploration: questions, observations, experiments, su
 ## Class Field Notes
 
 - **Your Name** — [Field Notes](LINK)
+- **Emma** - [Field Notes](https://github.com/et2882-stack/front-end-web/wiki/Week-12)
