@@ -12,3 +12,5 @@ Field Notes are records of exploration: questions, observations, experiments, su
 - **Silvia** — [Field Notes12](https://github.com/SilviaZzz1/Silvia-Zhou-front-end-web-Fall26/tree/main/Week12/week12component)
 - **Micah** — [Field Notes12](https://docs.google.com/presentation/d/1RX68EjpD8tqhX-tig89DnY5emQaEoiCNz1KwFJcwBxQ/edit?usp=sharing)
 - **Karen** — [Field Notes](https://github.com/ks7481/front-end-web/wiki/Week-12)
+- **Phoebe** — [Field Notes](https://github.com/Erdemeeesgithub/f26-ima/blob/main/week-12/README.md)
+
