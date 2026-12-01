@@ -13,4 +13,5 @@ Field Notes are records of exploration: questions, observations, experiments, su
 - **Micah** — [Field Notes12](https://docs.google.com/presentation/d/1RX68EjpD8tqhX-tig89DnY5emQaEoiCNz1KwFJcwBxQ/edit?usp=sharing)
 - **Karen** — [Field Notes](https://github.com/ks7481/front-end-web/wiki/Week-12)
 - **Phoebe** — [Field Notes](https://github.com/Erdemeeesgithub/f26-ima/blob/main/week-12/README.md)
+- **Ajay** - [Field Notes](https://github.com/ajaytemal-source/front-end-web/wiki/Week-12-Field-Notes)
 
