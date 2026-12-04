@@ -16,4 +16,5 @@ Field Notes are records of exploration: questions, observations, experiments, su
 - **Ajay** - [Field Notes](https://github.com/ajaytemal-source/front-end-web/wiki/Week-12-Field-Notes)
 - **Clara** - [Field Notes](https://github.com/yuec002/clara-front-end-web/wiki/FIELD-NOTES-%2312-%E2%80%90-PORTFOLIO-FINAL)
 - **SeungYeon** — [Field Notes](https://github.com/choisy0507/front-end-web/wiki/Week-12-Field-Notes)
+- **Siksaka** - [Field Notes](https://github.com/siksakas/few-2026-ima-siksakas/wiki/Week-12)
 
