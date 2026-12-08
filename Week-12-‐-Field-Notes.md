@@ -6,7 +6,7 @@ Field Notes are records of exploration: questions, observations, experiments, su
 
 ## Class Field Notes
 
-- **Your Name** — [Field Notes](LINK)
+- **Mike** — [Field Notes](https://app.notion.com/p/Front-end-web-3dca6cc1d6ab804eaadef3a41745d043?p=430a6cc1d6ab805cb4c7cf42b9a6ed1d&showMoveTo=true)
 - **Emma** - [Field Notes](https://github.com/et2882-stack/front-end-web/wiki/Week-12)
 - **Cyan** — [Field Notes](https://github.com/cykwoun/front-end-web/wiki/Week-12)
 - **Silvia** — [Field Notes12](https://github.com/SilviaZzz1/Silvia-Zhou-front-end-web-Fall26/tree/main/Week12/week12component)
