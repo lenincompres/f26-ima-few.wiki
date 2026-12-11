@@ -23,3 +23,4 @@ Your Field Notes are not only a record of what you made, but also of how your th
 ## Class Field Notes
 
 - **Your Name** — [Field Notes](LINK)
+- **Silvia** — [Finals](https://github.com/SilviaZzz1/Silvia-Zhou-front-end-web-Fall26/wiki/Silvia-Zhou-%E2%80%90-The-Final-Field-Note)
