@@ -50,3 +50,4 @@ You might also consider:
 - **SeungYeon Choi** - [Field Notes](https://github.com/choisy0507/front-end-web/wiki#week-02)
 - **Siksaka Suriyasat** - [Field Notes](https://github.com/siksakas/few-2026-ima-siksakas/wiki/Week-2)
 - **Micah Parnass** - [Field Notes](https://github.com/micahparnass/Front-End-Web-Micah-Parnass-/blob/main/README.md)
+- **Nini Johnson** — [Field Notes](https://github.com/75microwavesthrown/Front-End-Web/blob/main/week2)
