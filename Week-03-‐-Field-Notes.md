@@ -19,3 +19,4 @@ Field Notes are records of exploration: questions, observations, experiments, su
 - **Kajel Damani** - [Field Notes](https://github.com/kajeld/front-end-web/wiki/Week-Three)
 - **Siksaka S** - [Field Notes](https://github.com/siksakas/few-2026-ima-siksakas/wiki/Week-3)
 - **Micah Parnass** - [Field Notes](https://github.com/micahparnass/Front-End-Web-Micah-Parnass-/blob/main/Week3)
+- **Nini Johnson** — [Field Notes](https://github.com/75microwavesthrown/Front-End-Web/blob/main/week2)
