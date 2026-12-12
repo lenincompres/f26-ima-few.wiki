@@ -19,3 +19,4 @@ Field Notes are records of exploration: questions, observations, experiments, su
 - **Phoebe** — [Field Notes](https://github.com/Erdemeeesgithub/f26-ima/blob/main/week-07/README.md)
 - **Silvia** — [Week 07 Field Notes](https://github.com/SilviaZzz1/Silvia-Zhou-front-end-web-Fall26/tree/main/Week07)
 - **Siksaka** - [Field Notes](https://github.com/siksakas/few-2026-ima-siksakas/wiki/Week-7)
+- **Nini** — [Field Notes](https://github.com/75microwavesthrown/Front-End-Web/blob/main/week%208)
