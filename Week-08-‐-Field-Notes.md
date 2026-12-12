@@ -19,4 +19,5 @@ Field Notes are records of exploration: questions, observations, experiments, su
 - **Ajay** - [Field Notes](https://github.com/ajaytemal-source/front-end-web/wiki/Week-8-Field-Notes)
 - **Phoebe** - [Field Notes](https://github.com/Erdemeeesgithub/f26-ima/blob/main/week-08/README.md)
 - **Minnie** - [Field Notes](https://1o15nmxy.github.io/Front-end-Web/week-08/)
+- **Nini** — [Field Notes](https://github.com/75microwavesthrown/Front-End-Web/blob/main/week%209)
 
