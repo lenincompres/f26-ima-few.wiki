@@ -20,3 +20,4 @@ Field Notes are records of exploration: questions, observations, experiments, su
 - **Micah** - [Field Notes](https://github.com/micahparnass/Week-4-Homework/blob/main/README.md)
 - **Minnie** - [Field Notes](https://1o15nmxy.github.io/Front-end-Web/week-04/)
 - **Mike** - [Field Notes](https://github.com/CanOSoDAa/Front-end-web/blob/main/Front-end-web_website/README.md)
+- **Nini Johnson** — [Field Notes](https://github.com/75microwavesthrown/Front-End-Web/blob/main/week4)
