@@ -19,4 +19,5 @@ Field Notes are records of exploration: questions, observations, experiments, su
 - Mike Huang - [Field Notes](https://app.notion.com/p/week1-field-note-3dca6cc1d6ab8053877bc4c94e12f4c5?source=copy_link)
 - Micah Parnass - [Field Notes](https://github.com/micahparnass/Front-End-Web-Micah-Parnass-/wiki/Homework-Week-1)
 - Phoebe(Erdemdelgerekh) - [Field Notes](https://github.com/Erdemeeesgithub/f26-ima/blob/main/week-01/README.md)
+- Nini - [Field Notes](https://github.com/75microwavesthrown/Front-End-Web/blob/main/Field%20Notes%201)
 
