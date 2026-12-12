@@ -26,4 +26,5 @@ Your Field Notes are not only a record of what you made, but also of how your th
 - **Silvia** — [Finals](https://github.com/SilviaZzz1/Silvia-Zhou-front-end-web-Fall26/wiki/Silvia-Zhou-%E2%80%90-The-Final-Field-Note)
 - **Phoebe(Erdemdelgerekh)** — [Field Notes](https://github.com/Erdemeeesgithub/f26-ima/blob/main/week-13/README.md)
 - **Ajay** - [Final Field Notes](https://github.com/ajaytemal-source/front-end-web/wiki/Final-Field-Notes)
+- **Nini** — [Final Field Notes and website link](https://github.com/75microwavesthrown/Front-End-Web/blob/main/final)
 
