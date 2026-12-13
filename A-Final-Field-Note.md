@@ -27,4 +27,4 @@ Your Field Notes are not only a record of what you made, but also of how your th
 - **Phoebe(Erdemdelgerekh)** — [Field Notes](https://github.com/Erdemeeesgithub/f26-ima/blob/main/week-13/README.md)
 - **Ajay** - [Final Field Notes](https://github.com/ajaytemal-source/front-end-web/wiki/Final-Field-Notes)
 - **Nini** — [Final Field Notes and website link](https://github.com/75microwavesthrown/Front-End-Web/blob/main/final)
-
+- **SeungYeon** — [Field Notes](https://github.com/choisy0507/front-end-web/wiki/Week-13-Field-Notes)
