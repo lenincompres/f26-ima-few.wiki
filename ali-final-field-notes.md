@@ -1,0 +1,7 @@
+I joined this class in week 2 and had the interesting experience of taking this class and networked media at the same time. Networked media was more back-end focused, and the works it showed were more "web-art" while this class had more conventional websites (though very creative and well-made ones). I think the "web art" truly informed my more "conventional" final project: my portfolio.
+
+While making websites, I found myself referencing other artistic work I'd made—primarily my experimental short films. I took the visual design of my past films and used it for artistic, experimental sites, then later adapted it to a more "professional," traditional context. The web is not only about content and design - it is about atmosphere, storytelling, and immersion. I wanted to make my users feel "lost."
+
+It also was surprisingly inspiring for my creative writing. Storytelling on the web is obviously very different from prose or screenplays - I found myself playing a lot with addressing the user directly, or treating the browser as if it was alive and speaking to the user. I think this experience is going to inform my storytelling as I learn how to address an audience more directly, and to play with form more than content.
+
+Final website link in my [presentation](https://canva.link/7itdbrz6aw1ek20)
