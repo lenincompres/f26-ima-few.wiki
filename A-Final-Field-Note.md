@@ -28,3 +28,4 @@ Your Field Notes are not only a record of what you made, but also of how your th
 - **Ajay** - [Final Field Notes](https://github.com/ajaytemal-source/front-end-web/wiki/Final-Field-Notes)
 - **Nini** — [Final Field Notes and website link](https://github.com/75microwavesthrown/Front-End-Web/blob/main/final)
 - **SeungYeon** — [Field Notes](https://github.com/choisy0507/front-end-web/wiki/Week-13-Field-Notes)
+- **Emma** - [Field Notes](https://github.com/et2882-stack/front-end-web/wiki/Final)
