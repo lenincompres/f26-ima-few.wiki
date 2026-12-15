@@ -18,3 +18,4 @@ Field Notes are records of exploration: questions, observations, experiments, su
 - **Siksaka** - [Field Notes](https://github.com/siksakas/few-2026-ima-siksakas/wiki/Week-10)
 - **SeungYeon** — [Field Notes](https://github.com/choisy0507/front-end-web/wiki/Week-10-Field-Notes)
 - **Nini* — [Field Notes](https://github.com/75microwavesthrown/Front-End-Web/blob/main/week%2011)
+- **Kajel** - [Field Notes](https://github.com/kajeld/front-end-web/wiki/Week-10)
