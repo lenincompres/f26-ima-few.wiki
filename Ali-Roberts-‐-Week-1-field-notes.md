@@ -1,0 +1,7 @@
+When looking for interesting websites, I think about the site [Wiby](https://wiby.me/). It's a browser dedicated to websites from the old web. You can either click "surprise me" and it takes you to a website you never thought you could've ever discovered. Or you can try searching something, and it will show you a bunch of old, obscure websites vaguely related to whatever word you searched. I am drawn to this site because I love websites that are archival and reminiscent of an older internet where "amateurs" were more populated on the web and had their own sites. I believe the internet was originally meant for one to get lost, but with the advent of AI summaries and more "templated," AI-generated websites, we are losing that effect. 
+
+By arranging and linking information, I found that it can tell a story. Websites can be rabbit holes - one page leads to another page that leads to another page. It's all about what the web designer puts first to grab the user's attention, and then what they decide can be more hidden a few pages later...
+
+I'm still curious about how the form of websites themselves can push the boundaries for storytelling, beyond simply being a host for content.
+
+my first [website](http://68.183.134.242/project1/)
