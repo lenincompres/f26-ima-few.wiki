@@ -33,3 +33,4 @@ Your Field Notes are not only a record of what you made, but also of how your th
 - **Micah** - [Field Notes](https://github.com/micahparnass/A-final-field-note/wiki)
 - **Kajel** - [Field Notes](https://github.com/kajeld/front-end-web/wiki/Week-13)
 - **Clara** - [Field Notes](https://github.com/yuec002/clara-front-end-web/wiki/%2313-Final-Field-Note)
+- **Siksaka** - [Field Notes](https://github.com/siksakas/few-2026-ima-siksakas/wiki/Final-Field-Notes)
