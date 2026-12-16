@@ -26,3 +26,4 @@ Midterm Design Presentations:
 - **SeungYeon Choi** - [Field Notes and Presentation files](https://github.com/choisy0507/front-end-web/wiki#week-05)
 - **Kajel Damani** - [Field Notes & Presentation](https://github.com/kajeld/front-end-web/wiki/Week-05)
 - **Nini Johnson** — [Field Notes and presentation files](https://github.com/75microwavesthrown/Front-End-Web/blob/main/week%206)
+- **Siksaka** - [Field Notes](https://github.com/siksakas/few-2026-ima-siksakas/wiki/Week-5)
